@@ -35,7 +35,7 @@ A classic Tetris game implementation built in Python.
 
 ## Connect
 
-- [Portfolio](https://mharacewiat.github.io/mharacewiat/)
+- [Portfolio](https://mharacewiat.github.io/)
 - [haracewiat.pl](http://haracewiat.pl)
 - [X / Twitter](https://x.com/mharacewiat)
 - [Instagram](https://instagram.com/not_my_day_again)
